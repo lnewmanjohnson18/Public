@@ -1,0 +1,33 @@
+Privacy Policy
+Last Updated: 4/29/2026
+
+TLDR; Zudon only collects IP addresses to connect to multiplayer, those IPs are not stored anywhere in the game logic. They exist for 30 days in the server logs and then disappear.
+
+1. Information We Collect (Temporarily)
+To facilitate multiplayer gameplay and connect you with other players, our servers briefly process your Internet Protocol (IP) address.
+
+2. How We Use This Information
+Your IP address is used solely for:
+
+Matchmaking: Helping you find and connect to a game session.
+
+Connectivity: Ensuring data packets reach the right destination.
+
+3. Data Retention (The "No-Store" Policy)
+We do not store your IP address in a permanent database.
+
+In-Memory Only: During gameplay this data is processed in "real-time" memory to maintain your active connection. This information may be written to server logs.
+
+Automatic Deletion: Once your game session ends or you disconnect from the server, this information is flushed from our system.
+
+30-day Log Persistence: Connection information stored in logs is deleted after 30 days.
+
+4. Third-Party Sharing
+We do not sell, rent, or trade your data.
+
+5. Your Rights
+Since we do not store personal identifiers or maintain user accounts, we generally do not have "records" to provide if you request access to your data. You are playing anonymously as far as our servers are concerned.
+
+6. Contact Us
+If you have any questions about this policy or our technical setup, feel free to reach out at:
+sliderthegame@gmail.com.
